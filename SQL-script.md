@@ -125,4 +125,30 @@ insert into customer(company_name, street_adress, city, state, phone, balance, l
 insert into customer(company_name, street_adress, city, state, phone, balance, last_paid_amount, last_order_date) values ("Best Buy", "44 Best st", "Bestfield", "VA", "(333) 444-5555", 1200, 50.55, "2022-12-4");
 
 
+Insert into vendor(company_name,street_address, city, state, phone, balance, last_paid_amount, last_order_date, seasonal_discount_start)
+values ("USA Floarals", "666 Floral rd", "Flowerfield", "VA", "(444) 222 5555", 700, 100, "2021-04-04", "2022-06-06");
+
+Insert into item(name, vendor_id, selling_price,expiration, purchase_price, measurment_unit, quantity_available) 
+values("Rose", 1, 1, "2022-12-15",0.50,"EACH", 700);
+
+Insert into item(name, vendor_id, selling_price,expiration, purchase_price, measurment_unit, quantity_available) 
+values("Lilac", 1, 4, "2022-12-15",2,"EACH", 75);
+
+Insert into item(name, vendor_id, selling_price,expiration, purchase_price, measurment_unit, quantity_available) 
+values("Lavender", 1, 3, "2022-12-15",1.5,"EACH", 500);
+
+Insert into item(name, vendor_id, selling_price,expiration, purchase_price, measurment_unit, quantity_available) 
+values("Daisy", 1, 5, "2022-12-15",3,"EACH", 500);
+
+Insert into item(name, vendor_id, selling_price,expiration, purchase_price, measurment_unit, quantity_available) 
+values("Jasmine", 1, 7.5, "2022-12-15",5,"EACH", 30);
+
+
+Insert into item(name, vendor_id, selling_price,expiration, purchase_price, measurment_unit, quantity_available) 
+values("Lotus", 1, 10, "2022-12-8",7,"EACH", 30);
+
+Insert into item(name, vendor_id, selling_price,expiration, purchase_price, measurment_unit, quantity_available) 
+values("Greenery", 1, 10, "2022-12-8",7,"EACH", 30);
+
+
 
