@@ -71,3 +71,38 @@ Test files:
 * CustomerInvoiceControllerTest
 * Vendor_CustomerControllerTest
 **Total time contributed: 61 hours**
+
+
+
+# Robert Tedeschi
+* Implemented Feature 1
+* Implemented Feature 8, task 1 (ran out of time due to poor time management on my part, as well as dependencies on other code preventing me from starting earlier
+* Tested all my code before it was pushed to ensure functionality
+* Participated in UML diagram creation
+* Participated in database design (implementation of DB was 100% Inas)
+
+Classes Created:
+* Admin
+* AdminViewController
+* ChangePasswordViewController
+* CreatenonaUserProfileController
+* CreateUserProfileController
+* DeleteNonauserProfileController
+* DeleteUserProfileController
+* ListAllUsersViewController
+* SearchUserViewController
+* UpdateNonauserProfileController
+* UpdateUserProfileController
+
+FXML Files:
+* Admin-View
+* Change-Password-View
+* Create-nonaUser-Profile
+* Delete-Nonauser-Profile
+* Delete-User-Profile
+* List-All-Users-View
+* Search-User-View
+* Update-Nonauser-Profile
+* Update-User-Profile
+
+** Total Time Contribution: ~48 hours **
