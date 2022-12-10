@@ -1,4 +1,4 @@
-**# Inas Hamad**
+# Inas Hamad
 * Implemented feature 2 (customer profiles)
 * Implemented feature 6 (customer orders) 
 * Generated SQL script 
