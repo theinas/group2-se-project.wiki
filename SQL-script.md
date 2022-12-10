@@ -1,3 +1,11 @@
+# SQL setup
+1. Use MySQl Local host: jdbc:mysql://localhost:3306
+2. Create a user with the following credentials: User name: root, Password:OurPassword123
+3. generate the script below
+
+
+# MySQL script
+
 CREATE DATABASE project; #run this line only once
 
 use project;
