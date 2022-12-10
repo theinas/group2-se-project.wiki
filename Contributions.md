@@ -106,3 +106,39 @@ FXML Files:
 * Update-User-Profile
 
 ** Total Time Contribution: ~50 hours **
+
+# Joshua Blackburn
+* Implemented Feature 4
+* Implemented Feature 5
+* Remained active in Group chats and collaborative meetings
+* Participated in UML diagram creation
+* Ensured validations in all classes
+* Worked with Database for first time successfully
+* Learned a great deal about working with GIT, and software engineering practices
+
+Classes Created:
+* Item
+* Purchaser
+* Categories
+* Measurements
+* DeleteItemViewController
+* DisplayAllItemsViewController
+* EditItemViewController
+* Modified Input Validator, LoginController, PurchaseOrder, User
+* InventoryManager
+* InventoryManagerViewController
+* DisplayAllItemsViewController
+* PurchaserViewController
+* SearchForItemViewController
+
+FXML Files:
+* Add-item-view
+* Delete-item-view
+* Display-all-items-view
+* Edit-item-view
+* InventoryManager-view
+* Purchase-order-view
+* Search-for-item-view
+
+
+** Total Time Contribution: ~56 hours *
