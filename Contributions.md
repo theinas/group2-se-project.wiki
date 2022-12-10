@@ -42,3 +42,32 @@ FXML files:
 * search-customer-view
 
 **Total time contributed: 53 hours**
+
+
+
+# Tanni Dev
+*Implemented feature 3 ( Vendor Profiles)
+* Implemented feature 7 (Customer Invoice)
+*Participated in UML diagram creating 
+
+Classes Created:
+*Accountant
+*AccountantViewController
+*AlertController
+*CustomerInvoiceController
+*ErrorController
+*Purchaser
+*PurchaserViewController
+*Vendor_Customer
+*Vendor_CustomerController
+
+FXML files:
+*Account-view.fxml
+*CustomerInvoice.fxml
+*Purchaser-view.fxml
+*Vendor_Customer.fxml
+
+Test files:
+*CustomerInvoiceControllerTest
+*Vendor_CustomerControllerTest
+** Total time contributed: 61 hours**
