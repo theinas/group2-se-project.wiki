@@ -16,3 +16,6 @@ Including:
 
 # Meeting 4 
 Started coding
+
+# Weekly checkup meetings
+Weekly checkup meetings were done to make sure we are all synced. We also scheduled meetings as needed 
