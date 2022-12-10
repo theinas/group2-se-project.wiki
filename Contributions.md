@@ -41,7 +41,7 @@ FXML files:
 * Sales-person-view
 * search-customer-view
 
-**Total time contributed: 53 hours**
+**Total time contributed: 64 hours**
 
 
 
