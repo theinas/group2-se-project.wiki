@@ -50,24 +50,25 @@ FXML files:
 * Implemented feature 7 (Customer Invoice)
 *Participated in UML diagram creating 
 
-Classes Created:
-*Accountant
-*AccountantViewController
-*AlertController
-*CustomerInvoiceController
-*ErrorController
-*Purchaser
-*PurchaserViewController
-*Vendor_Customer
-*Vendor_CustomerController
+Classes Created:* 
+* Accountant
+* AccountantViewController
+* AlertController
+* CustomerInvoiceController
+* ErrorController
+* Purchaser
+* PurchaserViewController
+* Vendor_Customer
+* Vendor_CustomerController
 
 FXML files:
-*Account-view.fxml
-*CustomerInvoice.fxml
-*Purchaser-view.fxml
-*Vendor_Customer.fxml
+* Account-view.fxml
+* CustomerInvoice.fxml
+* Purchaser-view.fxml
+* Vendor_Customer.fxml
 
 Test files:
-*CustomerInvoiceControllerTest
-*Vendor_CustomerControllerTest
-** Total time contributed: 61 hours**
+* CustomerInvoiceControllerTest
+* Vendor_CustomerControllerTest
+
+* * Total time contributed: 61 hours* * 
