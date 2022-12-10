@@ -7,3 +7,5 @@
 * wrote wiki content and setup requirements
 * wrote factory design pattern
 * created initial login screen (edits were made to this by other team members)
+* merged other branches into main and did conflict resolution
+Total time contributed: 53 hours
