@@ -45,10 +45,10 @@ FXML files:
 
 
 
-**# Tanni Dev**
-*Implemented feature 3 ( Vendor Profiles)
+# Tanni Dev
+* Implemented feature 3 ( Vendor Profiles)
 * Implemented feature 7 (Customer Invoice)
-*Participated in UML diagram creating 
+* Participated in UML diagram creating 
 
 Classes Created:* 
 * Accountant
@@ -70,5 +70,4 @@ FXML files:
 Test files:
 * CustomerInvoiceControllerTest
 * Vendor_CustomerControllerTest
-
-* Total time contributed: 61 hours* * 
+**Total time contributed: 61 hours**
