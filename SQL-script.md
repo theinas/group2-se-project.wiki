@@ -1,15 +1,23 @@
 CREATE DATABASE project; #run this line only once
 
 use project;
+
 DROP TABLE IF EXISTS customer_invoice;
+
 DROP TABLE IF EXISTS customer_order;
+
 DROP TABLE IF EXISTS purchase_order;
+
 DROP TABLE IF EXISTS item;
+
 DROP TABLE IF EXISTS vendor;
+
 DROP TABLE IF EXISTS customer;
+
 DROP TABLE IF EXISTS users;
 
 CREATE TABLE `project`.`users` (
+
   `last_name` VARCHAR(15) NOT NULL,
   `first_name` VARCHAR(15) NOT NULL,
   `ID` int NOT NULL auto_increment,
