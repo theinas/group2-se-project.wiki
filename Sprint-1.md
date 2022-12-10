@@ -1,1 +1,0 @@
-The goal of this sprint is for each of us to complete the UML diagrams for each of our individual features. This sprint begins 10/17 and ends 10/24. At the end of this sprint we will have a meeting to make make sure all classes mesh together. 
