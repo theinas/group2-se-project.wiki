@@ -105,4 +105,4 @@ FXML Files:
 * Update-Nonauser-Profile
 * Update-User-Profile
 
-** Total Time Contribution: ~48 hours **
+** Total Time Contribution: ~50 hours **
