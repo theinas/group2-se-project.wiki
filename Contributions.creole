@@ -1,4 +1,4 @@
-# Inas Hamad
+**# Inas Hamad**
 * Implemented feature 2 (customer profiles)
 * Implemented feature 6 (customer orders) 
 * Generated SQL script 
@@ -45,7 +45,7 @@ FXML files:
 
 
 
-# Tanni Dev
+**# Tanni Dev**
 *Implemented feature 3 ( Vendor Profiles)
 * Implemented feature 7 (Customer Invoice)
 *Participated in UML diagram creating 
@@ -71,4 +71,4 @@ Test files:
 * CustomerInvoiceControllerTest
 * Vendor_CustomerControllerTest
 
-* * Total time contributed: 61 hours* * 
+* Total time contributed: 61 hours* * 
