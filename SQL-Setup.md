@@ -154,6 +154,9 @@ insert into customer(company_name, street_adress, city, state, phone, balance, l
 Insert into vendor(company_name,street_address, city, state, phone, balance, last_paid_amount, last_order_date, seasonal_discount_start)
 values ("USA Floarals", "666 Floral rd", "Flowerfield", "VA", "(444) 222 5555", 700, 100, "2021-04-04", "2022-06-06");
 
+Insert into vendor(company_name,street_address, city, state, phone, balance, last_paid_amount, last_order_date, seasonal_discount_start)
+values ("Yummy produce", "666 Fruits rd", "Orangefield", "MI", "(222) 999-5555", 1490, 130, "2021-09-04", "2022-12-08");
+
 Insert into item(name, vendor_id, selling_price,expiration, purchase_price, measurment_unit, quantity_available) 
 values("Rose", 1, 1, "2022-12-15",0.50,"EACH", 700);
 
