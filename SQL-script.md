@@ -17,8 +17,7 @@ DROP TABLE IF EXISTS customer;
 DROP TABLE IF EXISTS users;
 
 CREATE TABLE `project`.`users` (
-
-  `last_name` VARCHAR(15) NOT NULL,
+`last_name` VARCHAR(15) NOT NULL,
   `first_name` VARCHAR(15) NOT NULL,
   `ID` int NOT NULL auto_increment,
   `password` VARCHAR(16),
@@ -27,6 +26,7 @@ CREATE TABLE `project`.`users` (
   UNIQUE INDEX `ID_UNIQUE` (`ID` ASC) VISIBLE)
   ENGINE = InnoDB
 AUTO_INCREMENT = 1;
+
 
 CREATE TABLE `project`.`customer` (
   `ID` INT NOT NULL AUTO_INCREMENT,
@@ -45,6 +45,7 @@ CREATE TABLE `project`.`customer` (
   ENGINE = InnoDB
 AUTO_INCREMENT = 1;
 
+
 CREATE TABLE `project`.`vendor` (
   `ID` INT NOT NULL AUTO_INCREMENT,
   `company_name` VARCHAR(20) ,
@@ -62,6 +63,7 @@ CREATE TABLE `project`.`vendor` (
   UNIQUE INDEX `street_address_UNIQUE` (`street_address` ASC) VISIBLE)
 ENGINE = InnoDB
 AUTO_INCREMENT = 1;
+
 
 CREATE TABLE `project`.`item` (
   `ID` INT NOT NULL AUTO_INCREMENT,
@@ -82,6 +84,7 @@ CREATE TABLE `project`.`item` (
     REFERENCES `project`.`vendor` (`ID`))
 ENGINE = InnoDB
 AUTO_INCREMENT = 0;
+
 
 CREATE TABLE `project`.`purchase_order` (
   `ID` INT NOT NULL AUTO_INCREMENT,
@@ -109,6 +112,7 @@ CREATE TABLE `project`.`customer_order` (
 ENGINE = InnoDB
 AUTO_INCREMENT = 1;
 
+
 CREATE TABLE `project`.`customer_invoice` (
   `ID` INT NOT NULL,
   `customer_order_id` INT,
@@ -123,13 +127,19 @@ ENGINE = InnoDB
 AUTO_INCREMENT = 1;
 
 insert into users(last_name, first_name, password, role) values ("adam", "adams", "123abc", "ADMIN");
+
 insert into users(last_name, first_name, password, role) values ("scott", "smith", "123abc", "OWNER");
+
 insert into users(last_name, first_name, password, role) values ("sarah", "hernandez", "123abc", "INVENTORY_MANAGER");
+
 insert into users(last_name, first_name, password, role) values ("bill", "bills", "123abc", "SALES_PERSON");
+
 insert into users(last_name, first_name, password, role) values ("sophie", "lewis", "123abc", "PURCHASER");
+
 insert into users(last_name, first_name, password, role) values ("mark", "jones", "123abc", "ACCOUNTANT");
 
 insert into customer(company_name, street_adress, city, state, phone, balance, last_paid_amount, last_order_date) values ("USA reasl estate", "123 Estate rd", "housville", "PA", "(111) 222-333", 500, 200, "2022-12-01");
+
 insert into customer(company_name, street_adress, city, state, phone, balance, last_paid_amount, last_order_date) values ("Best Buy", "44 Best st", "Bestfield", "VA", "(333) 444-5555", 1200, 50.55, "2022-12-4");
 
 
